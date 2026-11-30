@@ -1,0 +1,4 @@
+interface:
+  display_name: "商铺基础信息梳理"
+  short_description: "对照商场铺号图、平面图和机电系统图，梳理商铺现状条件并生成 Excel 台账"
+  default_prompt: "用 $shop-basics-inventory 核对我打开的商场图纸，生成商铺基础信息 Excel，缺项留空。"
